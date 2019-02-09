@@ -2,7 +2,7 @@
 
 最新地址一：[www.luoliz.com](http://www.luoliz.com)
 
-最新地址二：[www.superme6.com](https://superme6.com)
+最新地址二：[www.avliuliu1.com](http://avliuliu1.com)
 
 请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系：2702907263
 
